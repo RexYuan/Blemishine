@@ -30,4 +30,7 @@ export PATH="/usr/local/opt/gnu-sed/libexec/gnubin:$PATH"
 export PATH="/usr/local/opt/curl/bin:$PATH"
 
 # pipx
-export PATH="/Users/rexyuan/.local/bin:$PATH"
+export PATH="/Users/rex/.local/bin:$PATH"
+
+# dedup
+typeset -U path

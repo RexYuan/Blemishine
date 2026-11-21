@@ -146,10 +146,10 @@
     "editor.formatOnType": true
   },
   "perl.perlInc": [
-    "/Users/rexyuan/perl5/lib/perl5/5.30.3/darwin-thread-multi-2level",
-    "/Users/rexyuan/perl5/lib/perl5/5.30.3",
-    "/Users/rexyuan/perl5/lib/perl5/darwin-thread-multi-2level",
-    "/Users/rexyuan/perl5/lib/perl5"
+    "/Users/rex/perl5/lib/perl5/5.30.3/darwin-thread-multi-2level",
+    "/Users/rex/perl5/lib/perl5/5.30.3",
+    "/Users/rex/perl5/lib/perl5/darwin-thread-multi-2level",
+    "/Users/rex/perl5/lib/perl5"
   ],
   "editor.formatOnPaste": false,
   "security.workspace.trust.untrustedFiles": "open",

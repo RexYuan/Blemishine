@@ -17,12 +17,12 @@ install: install-casks
 install-formulae: preq
 	# brew leaves
 	for formula in $$(cat formulae); do \
-		brew install $$formula;         \
+		brew install $$formula -y;         \
 	done;
 
 .PHONY: install-casks
 install-casks: preq
 	# brew list --cask
 	for cask in $$(cat casks); do   \
-		brew install --cask $$cask; \
+		brew install --cask $$cask -y; \
 	done;
