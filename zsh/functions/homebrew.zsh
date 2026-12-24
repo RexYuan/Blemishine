@@ -4,7 +4,7 @@
 function upbrew {
     with-sudo-keepalive "$SHELL" -c '
         brew update
-        brew upgrade
+        brew upgrade -y
         brew cleanup
     '
 }

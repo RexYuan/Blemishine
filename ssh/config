@@ -34,6 +34,10 @@ Host ms01
     HostName 192.168.50.100
     User rex
 
+Host diy
+    HostName 192.168.50.174
+    User rex
+
 Host ts-nuc nuc.ts ts-nuc.mau-elevator.ts.net
     User rex
 
